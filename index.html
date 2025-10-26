@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css" />
+    <title>Happy Birthday</title>
+</head>
+<body>
+    <div class="floating-elements" id="bubbles"></div>
+    
+    <div class="container">
+        <div class="header">
+            <h1 class="cute-title">Happy Birthday</h1>
+            <p class="subtitle">Our Sweet Love Fantasy</p>
+            <div class="hearts-row">
+                <span>💕</span>
+                <span>💖</span>
+                <span>💗</span>
+                <span>💖</span>
+                <span>💕</span>
+            </div>
+    </div>
+
+    <div class="counter-box">
+        <h2 class="counter-title">Time we've Been Together</h2>
+        <div class="counter-grid">
+            <div class="counter-card">
+                <span class="counter-num" id="days">0</span>
+                <span class="counter-label">Days</span>
+            </div>
+            <div class="counter-card">
+                <span class="counter-num" id="hours">0</span>
+                <span class="counter-label">Hours</span>
+            </div>
+            <div class="counter-card">
+                <span class="counter-num" id="minutes">0</span>
+                <span class="counter-label">Minutes</span>                
+            </div>
+            <div class="counter-card">
+                <span class="counter-num" id="seconds">0</span>
+                <span class="counter-label">Seconds</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="love-letter">
+        <h2>My Sweet Baby,</h2>
+        <p>
+            Happy happy happy birthday to my dearest girl, always know that I will forever love and cherish you. I'm so thankful for you, for everything that you have done. I love you so much. Have a beautiful day! and counter ng gaano na tayo katagal hehe <3
+        </p>
+    </div>
+
+    <div class="memory-section">
+        <h2 class="section-title">Our Special Moments</h2>
+        <div class="memory-grid">
+            <div class="memory-card">
+                <div class="memory-icon">🌟</div>
+                <h3>First Date</h3>
+                <p>The magical moment when we realized this was something special</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🎂</div>
+                <h3>Celebrations</h3>
+                <p>Every Birthday, Holiday, and Milestones are made sweeter with you</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">✈️</div>
+                <h3>Adventures</h3>
+                <p>All the places that we've explored and memories that we've created</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🏡</div>
+                <h3>Cozy Nights</h3>
+                <p>Simple moments together that mean the world to us</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🎵</div>
+                <h3>Our Songs</h3>
+                <p>The melody that will always remind us of our love</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">👩‍❤️‍👨</div>
+                <h3>Forever</h3>
+                <p>The promise we made to always be there for each other</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="memory-section">
+        <h2 class="section-title">Our Photo Memories</h2>
+        <div class="photo-gallery">
+            <div class="photo-item">
+                <!-- 📷 -->
+                <img src="./images/m2.jpg" alt="no-image">
+            </div>
+            <div class="photo-item"
+                <!-- 💝 -->
+                 <img src="./images/m1.jpg" alt="no-image">
+            </div>
+             <div class="photo-item">
+                <!-- 🎀 -->
+                 <img src="./images/m3.jpg" alt="no-image">
+             </div>
+             <div class="photo-item">
+                <!-- 🦋 -->
+                 <img src="./images/m4.jpg" alt="no-image">
+             </div>
+             <div class="photo-item">
+                <!-- 🌸 -->
+                 <img src="./images/m6.jpg" alt="no-image">
+             </div>
+        </div>
+    </div>
+
+    <button class="sweet-button" onclick="showSweetMessage() ">Send Me Love! 💌</button>
+
+    <div class="footer">Forever Yours 💕Always Mine</div>
+</div>
+
+<div class="popup" id="popup">
+    <div class="popup-card">
+        <p id="messageText"></p>
+        <button id="closePopup">Close 💕</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+    <audio src="./Audio/Everything Stays.mp3" id="bgMusic" autoplay loop></audio>>
+</body>
+</html>
